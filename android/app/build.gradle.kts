@@ -7,8 +7,7 @@ plugins {
 android {
     namespace = "com.example.activite2"
     compileSdk = flutter.compileSdkVersion
-    // NDK déjà installé sur mon PC
-    ndkVersion = "30.0.16248370"
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
